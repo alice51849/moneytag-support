@@ -8,9 +8,10 @@
 
 ## Facts
 - Free: 1 project and 5 transactions, no time limit, no ads.
-- Lifetime Pro: one-time purchase, never a subscription. Unlocks unlimited
-  projects and transactions, cross-project tag analysis, custom categories and
-  tags, CSV and PDF export, backup and restore.
+- Lifetime Pro: one-time purchase, never a subscription. On iPhone and
+  iPad it unlocks unlimited projects, transactions and tags, cross-project tag
+  analysis, custom categories and tags, CSV and PDF export, backup and restore.
+  Android limits differ; see the Google Play description.
 - On the Home screen, choose an input currency and use public automatic rates
   refreshed about every 6 hours, set a manual rate, or reset to automatic.
   Converted amounts are saved in the project's base currency. Saved rates work

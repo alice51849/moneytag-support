@@ -139,9 +139,10 @@ review), and make sure the privacy URL inside the app points at the live page.
 - Reference rates are derived from European Central Bank data via Frankfurter
   and are for informational use.
 - Free tier: 1 project + 5 transactions. Lifetime Pro is a one-time purchase
-  (never a subscription) unlocking unlimited projects and transactions,
-  cross-project tag analysis, custom categories and tags, CSV/PDF export,
-  backup and restore.
+  (never a subscription). On iPhone/iPad it unlocks unlimited projects,
+  transactions and tags, cross-project tag analysis, custom categories and
+  tags, CSV/PDF export, backup and restore. Android differs (Google Play: up to
+  60 projects and 5,000 transactions).
 - Apple Watch app and Home Screen / Lock Screen widgets read on-device data
   through Apple's app group and Watch Connectivity only.
 - In-app purchases and restores are handled entirely by Apple.
